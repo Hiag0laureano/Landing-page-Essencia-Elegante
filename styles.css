@@ -75,3 +75,7 @@ h1,h2{letter-spacing:.01em}
 .ee-novo.centro{display:inline-flex}
 .frase-loja,.pedir{text-align:center}
 .ee-novo svg{left:-8px;bottom:-10px;width:122px;height:61px}
+.marca{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--creme)}
+.marca span{font-family:Italiana,serif;font-size:27px;letter-spacing:.04em;white-space:nowrap}
+.marca em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--caramelo2)}
+@media(max-width:640px){.marca span{font-size:21px}.marca img{width:46px;height:46px}}
