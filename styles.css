@@ -79,3 +79,6 @@ h1,h2{letter-spacing:.01em}
 .marca span{font-family:Italiana,serif;font-size:27px;letter-spacing:.04em;white-space:nowrap}
 .marca em{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--caramelo2)}
 @media(max-width:640px){.marca span{font-size:21px}.marca img{width:46px;height:46px}}
+.btn,.btn-vazado,.btn-topo{display:inline-block;transition:background-color .35s ease,color .35s ease,border-color .35s ease,transform .35s cubic-bezier(.22,1,.36,1)}
+.btn-vazado:hover,.btn-topo:hover{background:#3a2413;border-color:#3a2413;color:#fff;transform:scale(1.05)}
+.btn:hover{transform:scale(1.05)}
